@@ -1,0 +1,14 @@
+PL ELO RATINGS 2025-26 SUMMARY REPORT
+========================================
+
+Predictive Performance Metrics:
+------------------------------
+Standard Elo Model:
+  Log Loss:      1.0429
+  Brier Score:   0.6286
+  Accuracy:      48.42%
+
+MoV (Goal Difference Adjusted) Elo Model:
+  Log Loss:      1.0422
+  Brier Score:   0.6283
+  Accuracy:      49.21%
